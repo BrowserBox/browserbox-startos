@@ -1,6 +1,6 @@
 # BrowserBox (BYOL) for StartOS
 
-StartOS package of [BrowserBox](https://browserbox.io), commercial remote browser isolation software (bring your own license). Package version `21.1.1:0`, upstream release 21.1.1.
+StartOS package of [BrowserBox](https://browserbox.io/go/cat-startos?to=truenas), commercial remote browser isolation software (bring your own license). Package version `21.1.1:0`, upstream release 21.1.1.
 
 ## License
 
