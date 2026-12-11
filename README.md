@@ -1,6 +1,8 @@
 # BrowserBox (BYOL) for StartOS
 
-StartOS package of [BrowserBox](https://browserbox.io/go/cat-startos?to=truenas), commercial remote browser isolation software (bring your own license). Package version `21.1.1:0`, upstream release 21.1.1.
+StartOS package of BrowserBox, commercial remote browser isolation software (bring your own license). Package version `21.1.1:0`, upstream release 21.1.1.
+
+**Installed on StartOS and need a key?** The service will not start until a valid key is set. Commercial is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain. [**Get your product key**](https://browserbox.io/go/gh-startos-readme-key?to=truenas)
 
 ## License
 
