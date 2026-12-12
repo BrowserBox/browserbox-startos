@@ -6,7 +6,7 @@ StartOS package of BrowserBox, commercial remote browser isolation software (bri
 
 ## Install by sideloading (experimental)
 
-This package has not been tested on a live StartOS server. It is not in the Start9 Community Registry, and Start9 does not support it. The image needs a BrowserBox license key and validates it against BrowserBox servers.
+This package has not been tested on a live StartOS server. It is not in the Start9 Community Registry, and Start9 does not support it. The image needs a BrowserBox license key and validates it against BrowserBox servers. The CI builds use temporary signing keys; we have not published an independent signing-key fingerprint for these files. The StartOS signer warning cannot establish our identity.
 
 1. Download the `.s9pk` for your server's architecture from the [21.1.1 experimental release](https://github.com/BrowserBox/browserbox-startos/releases/tag/v21.1.1-startos-experimental): `x86_64` for Intel/AMD, `aarch64` for ARM64.
 2. In StartOS, open **Sideload**, select the downloaded file, review its signer and install. If the signer is not trusted, StartOS warns and asks you to confirm the risk. Keep the tab open during upload. See [StartOS sideloading](https://docs.start9.com/start-os/sideloading.html).
