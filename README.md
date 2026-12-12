@@ -4,6 +4,16 @@
 
 StartOS package of BrowserBox, commercial remote browser isolation software (bring your own license). Package version `21.1.1:0`, upstream release 21.1.1.
 
+## Install by sideloading (experimental)
+
+This package has not been tested on a live StartOS server. It is not in the Start9 Community Registry, and Start9 does not support it. The image needs a BrowserBox license key and validates it against BrowserBox servers.
+
+1. Download the `.s9pk` for your server's architecture from the [21.1.1 experimental release](https://github.com/BrowserBox/browserbox-startos/releases/tag/v21.1.1-startos-experimental): `x86_64` for Intel/AMD, `aarch64` for ARM64.
+2. In StartOS, open **Sideload**, select the downloaded file, review its signer and install. If the signer is not trusted, StartOS warns and asks you to confirm the risk. Keep the tab open during upload. See [StartOS sideloading](https://docs.start9.com/start-os/sideloading.html).
+3. Open the BrowserBox service and run **Set License and Hostname**. Enter a valid key and the hostname you will use to open the service, then start it and check its health and UI.
+
+Sideloading does not add BrowserBox to a Marketplace registry. Check the releases page for future packages; this install has no BrowserBox registry update feed.
+
 ## License
 
 The packaging files in this repository (the StartOS wrapper) are MIT licensed, see `LICENSE`. The BrowserBox container image they run, `ghcr.io/browserbox/browserbox`, is not covered by that licence: it is commercial bring-your-own-license software under https://dosaygo.com/terms.txt and needs a valid BrowserBox license key.
