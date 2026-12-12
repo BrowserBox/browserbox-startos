@@ -2,7 +2,7 @@
 
 **Installed on StartOS and need a key?** [**Get your product key**](https://browserbox.io/go/gh-startos-readme-key?to=truenas). The service will not start until a valid key is set. Commercial is $119/seat/year. To try it first: $20/seat for 7 days with any email (refunded when you buy), or $5 for 14 days with a company domain.
 
-StartOS package of BrowserBox, commercial remote browser isolation software (bring your own license). Package version `21.1.1:0`, upstream release 21.1.1.
+StartOS package of BrowserBox, commercial remote browser isolation software (bring your own license). This branch prepares package version `21.1.2:0`, upstream release 21.1.2. The available experimental sideload release below remains 21.1.1.
 
 ## Install by sideloading (experimental)
 
@@ -20,7 +20,7 @@ The packaging files in this repository (the StartOS wrapper) are MIT licensed, s
 
 ## Details
 
-- Image: `ghcr.io/browserbox/browserbox:21.1.1`, multi-arch OCI index `sha256:b587f49e48d33f01d5a97f1a87fd2342eb6dfa4186dd20cb886b6d8bee08677f` (amd64 + arm64). `scripts/verify-digest.sh` fails if the tag stops resolving to that digest.
+- Image: `ghcr.io/browserbox/browserbox:21.1.2`, multi-arch OCI index `sha256:b115f1dee7a9b3339f097deddafa562f801c8fc336df0c467aab0db7bab0f337` (amd64 + arm64). `scripts/verify-digest.sh` fails if the tag stops resolving to that digest.
 - Architectures: `x86_64`, `aarch64`.
 - Volumes: `main` mounted at `/home/bbuser` (BrowserBox home and profile), `config` (license, hostname, optional login token; `config.json`). Both are backed up.
 - Environment set by the package: `LICENSE_KEY`, `BBX_TEST_AGREEMENT=true`, `BBX_HOSTNAME`, `BBX_TLS_MODE=external` (StartOS terminates TLS), `PORT=8080`, optional `LOGIN_TOKEN`.
@@ -39,6 +39,6 @@ Needs `start-cli` >= 3.0.0 inside a packaging workspace and a running Docker dae
 
 ## Known limits
 
-- Not run on a live StartOS host; `tsc --noEmit` and `s9pk pack` (aarch64) pass.
+- Not run on a live StartOS host; the previous 21.1.1 package passed `tsc --noEmit` and `s9pk pack` (aarch64).
 - The upstream container is run with `shm_size: 1gb` and `SYS_NICE` by the other catalogs. StartOS packages cannot set either, so audio renice and large `/dev/shm` use are unverified there.
 - `BBX_HOSTNAME` must be the hostname you actually browse to (the `.local` or clearnet address of the Web UI interface); changing it needs a re-run of the action.
