@@ -13,11 +13,11 @@ export const manifest = setupManifest({
   volumes: ['main', 'config'],
   images: {
     browserbox: {
-      // Release 21.1.11, multi-arch OCI index
-      // sha256:a8633c583095c104ba36498c1e17426a00ee7c7f506d345ab1044e0bb7af812e
+      // Release 21.2.1, multi-arch OCI index
+      // sha256:385fa3a261f06fb613d2d774cbe0bdc605b26a5c57c99dfdc2b0bfe60dfb2108
       // (linux/amd64 + linux/arm64). start-cli resolves images by tag, so the
       // digest is checked at build time (scripts/verify-digest.sh), not in the ref.
-      source: { dockerTag: 'ghcr.io/browserbox/browserbox:21.1.11' },
+      source: { dockerTag: 'ghcr.io/browserbox/browserbox:21.2.1' },
       arch: ['x86_64', 'aarch64'],
     },
   },
